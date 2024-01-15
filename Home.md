@@ -6,4 +6,5 @@ IntelliStudy is an AI-powered platform making studying for your upcoming tests e
 
 # Group Members
 Omar Aly - oaly042@uottawa.ca
+
 Omar Abotahoon - oabot040@uottawa.ca 
