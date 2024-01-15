@@ -12,9 +12,14 @@ Create a user-friendly UI that allows the user to choose from the following feat
 
 ## Learning Objectives
 * Developing an AI based full-stack application front start to finish.
-* Learning new technologies such as using custom gpts.
+* Learning new technologies such as using custom GPTs.
 
 # Group Members
 Omar Aly - oaly042@uottawa.ca
 
 Omar Abotahoon - oabot040@uottawa.ca 
+
+# Client Information
+Customer name:
+Customer Email:
+Customer Affiliation:
