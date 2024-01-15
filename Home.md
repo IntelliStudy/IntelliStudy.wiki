@@ -7,7 +7,7 @@ IntelliStudy is an AI-powered platform making studying for your upcoming tests e
 ## Project Goals
 Create a user-friendly UI that allows the user to choose from the following features to enhance their learning experience:
 * Create a quiz maker based on user submitted material using AI.
-* 2. Create a note summarizer based on user submitted material using AI.
+* Create a note summarizer based on user submitted material using AI.
 * Create a cheat sheet maker based on user submitted material using AI.
 
 ## Learning Objectives
