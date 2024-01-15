@@ -21,5 +21,7 @@ Omar Abotahoon - oabot040@uottawa.ca
 
 # Client Information
 Customer name:
+
 Customer Email:
+
 Customer Affiliation:
