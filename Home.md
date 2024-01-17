@@ -24,4 +24,4 @@ Customer name: Dylan Lees
 
 Customer Email: dylan.lees@hotmail.com
 
-Customer Affiliation: Backend Engineer at Field Effect Software 
+Customer Affiliation: Field Effect Software 
