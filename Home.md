@@ -20,8 +20,8 @@ Omar Aly - oaly042@uottawa.ca
 Omar Abotahoon - oabot040@uottawa.ca 
 
 # Client Information
-Customer name:
+Customer name: Dylan Lees
 
-Customer Email:
+Customer Email: dylan.lees@hotmail.com
 
-Customer Affiliation:
+Customer Affiliation: Backend Engineer at Field Effect Software 
