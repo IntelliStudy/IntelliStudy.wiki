@@ -43,7 +43,7 @@ Create a user-friendly UI that allows the user to choose from the following feat
 * Users can upload their notes files into IntelliStudy through a friendly user interface.
 * Users should be able to take an AI-generated quiz based on their notes.
 * Users should be able to customize their quiz format though the UI or upload a similar exam for format reference.
-** Types of questions (MCQs, T/Fs, short/long answer), # of questions, timed or not timed, etc.
+> Types of questions (MCQs, T/Fs, short/long answer), # of questions, timed or not timed, etc.
 * Users should be able to view quiz results by question and view correct answers.
 * users should be able to generate and take a new quiz focusing on the weak areas of their previous quiz.
 * Users should be able to view a summarized note file and a cheat sheet file based on their uploaded notes.
@@ -56,14 +56,14 @@ Create a user-friendly UI that allows the user to choose from the following feat
 
 * Data Privacy 
 
-** IntelliStudy collects and analyzes user notes, including class notes, and some class notes could be considered property of the professor or university, so there might be legal issues for misuse of property
+> IntelliStudy collects and analyzes user notes, including class notes, and some class notes could be considered property of the professor or university, so there might be legal issues for misuse of property
 
 
 ## Social Issues
 
 * Ethical use at School
 
-** IntelliStudy could be used during closed book exams when not allowed by professors, which is allows for unethical use of the application
+> IntelliStudy could be used during closed book exams when not allowed by professors, which is allows for unethical use of the application
 
 ## Anticipated Risks
 * Higher complexity than initially expected
