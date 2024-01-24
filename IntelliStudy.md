@@ -50,8 +50,7 @@ Create a user-friendly UI that allows the user to choose from the following feat
 
 ## Expected Architecture
 
-
-https://lucid.app/lucidchart/d6ff1664-10de-4d66-8fce-3a77271f8173/edit?viewport_loc=-242%2C-433%2C2769%2C1577%2C0_0&invitationId=inv_0edbcb43-d02e-4a61-b62e-9a8b74573ac8
+<img width="1156" alt="image" src="https://github.com/IntelliStudy/IntelliStudy/assets/71235301/2f33c3f6-1601-48b2-a0c3-bce666c1fcf7">
 
 ## Legal Issues
 
