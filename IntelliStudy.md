@@ -10,11 +10,9 @@ IntelliStudy is an AI-powered platform making studying for your upcoming tests e
 
 Full-Stack Developer, Application Architect, QA Manager, Project Manager, UX Designer
 
-Omar Aly - [oaly042@uottawa.ca](mailto:oaly042@uottawa.ca)
-Roles: Full-Stack Developer, Application Architect, QA Manager, UX Designer
+Omar Aly - [oaly042@uottawa.ca](mailto:oaly042@uottawa.ca) | Roles: Full-Stack Developer, Application Architect, QA Manager, UX Designer
 
-Omar Abotahoon - oabot040@uottawa.ca 
-Roles: Full-Stack Developer, QA Manager, Project Manager, UX Designer
+Omar Abotahoon - oabot040@uottawa.ca | Roles: Full-Stack Developer, QA Manager, Project Manager, UX Designer
 
 
 ## Client Information
