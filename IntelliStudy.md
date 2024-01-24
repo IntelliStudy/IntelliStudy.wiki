@@ -54,16 +54,16 @@ Create a user-friendly UI that allows the user to choose from the following feat
 
 ## Legal Issues
 
-* Data Privacy 
+Data Privacy 
 
-> IntelliStudy collects and analyzes user notes, including class notes, and some class notes could be considered property of the professor or university, so there might be legal issues for misuse of property
+* IntelliStudy collects and analyzes user notes, including class notes, and some class notes could be considered property of the professor or university, so there might be legal issues for misuse of property
 
 
 ## Social Issues
 
-* Ethical use at School
+Ethical use at School
 
-> IntelliStudy could be used during closed book exams when not allowed by professors, which is allows for unethical use of the application
+* IntelliStudy could be used during closed-book exams when not allowed by professors, which is allows for unethical use of the application
 
 ## Anticipated Risks
 * Higher complexity than initially expected
