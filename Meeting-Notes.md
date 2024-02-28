@@ -13,3 +13,10 @@
 * Discussed next steps, **suggested to start looking into AI implementation of application**
 * Took suggestions for how to deploy the application
 * Quickly showed repository structure
+
+## Meeting on February 28, 2024
+* Explained and demoed OpenAI's API playground feature
+* Discussed prompt engineering to determine which prompts to feed the OpenAI API
+* Asked client about how the UI should look like and behave
+* Client thinks profile information should be in a separate section
+* Client prefers to separate things by courses where user will have a list of courses they're taking and each one will have notes uploaded to it and its generated quizzes.
