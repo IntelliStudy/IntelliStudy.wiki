@@ -20,3 +20,11 @@
 * Asked client about how the UI should look like and behave
 * Client thinks profile information should be in a separate section
 * Client prefers to separate things by courses where user will have a list of courses they're taking and each one will have notes uploaded to it and its generated quizzes.
+
+## Meeting on March 12, 2024
+* Demoed frontend work setup to client
+* Demonstrated the figma sketches of different pages and user flow of application to client
+* Showed main page, login page, course dashboard page
+* Discussed structure of course-quiz relation and organization, and whether or not course quiz organization is required by client
+* Demonstrated Google Auth and Signup/Login features to client
+* Discussed that we will have working file upload and quiz generation by next meeting
