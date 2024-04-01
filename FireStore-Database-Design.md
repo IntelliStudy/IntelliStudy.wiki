@@ -1,5 +1,9 @@
 A firestore database is a no-sql document database. It consists of collections of documents where each document represents an instance of the collection it's a part of. Each document has various key-value pairs called fields which is where the information pertaining to that specific document is stored. Below is the design of the Firestore database used:
 
+
+![image](https://github.com/IntelliStudy/IntelliStudy/assets/71092616/6deddb52-4655-479c-922c-2bd50992e6ba)
+
+
 ### Users Collection:
 Document per user, identified by a unique user ID.
 Fields:
