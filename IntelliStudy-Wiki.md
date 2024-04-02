@@ -48,7 +48,8 @@ Create a user-friendly UI that allows the user to choose from the following feat
 
 ## Expected Architecture
 
-![image](https://github.com/IntelliStudy/IntelliStudy/assets/71092616/e8e022c4-7a97-431f-88da-9b02f040a3b5)
+<img width="1295" alt="image" src="https://github.com/IntelliStudy/IntelliStudy/assets/71092616/1ebd04ae-f2aa-4c90-bfd3-fb06d0bf63bc">
+
 
 
 
