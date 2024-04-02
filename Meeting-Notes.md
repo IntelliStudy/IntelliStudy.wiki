@@ -28,3 +28,9 @@
 * Discussed structure of course-quiz relation and organization, and whether or not course quiz organization is required by client
 * Demonstrated Google Auth and Signup/Login features to client
 * Discussed that we will have working file upload and quiz generation by next meeting
+
+## Meeting on April 2, 2024
+* Demoed Quiz Generation Feature to client with flow of application. This involves the file upload function and actual quiz generation
+* Talked about next steps for feature development in the future
+* Client asked if uploading multiple files at once is possible
+* Informed client that we plan to stay in contact over the summer to work on the meeting
