@@ -34,3 +34,13 @@
 * Talked about next steps for feature development in the future
 * Client asked if uploading multiple files at once is possible
 * Informed client that we plan to stay in contact over the summer to work on the meeting
+
+# Winter Semester
+
+## Meeting on September 11, 2024
+* First meeting since the winter, catching up on what we had before the summer then talked about our redesigned
+* Demoed existing app that we worked on throughout the summer, new landing page, new UI, quiz functionality 
+* Discussed next steps in our plan for the remainder of the semester
+* Suggested adding hyperlink for quiz correct solution when getting a question wrong
+* Got feedback on Quiz UI, suggested format improvement for multiple choice questions, add colour/liveliness to page
+* Suggested to validate that a file is a pdf (could convert files to pdfs?)
