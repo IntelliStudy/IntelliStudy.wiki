@@ -1,3 +1,5 @@
+# Capstone Part 1
+
 ## Meeting on January 19, 2024
 * Introduced client to course structure and client requirements
 * Setup slack as main communication channel between team members and client
@@ -35,7 +37,7 @@
 * Client asked if uploading multiple files at once is possible
 * Informed client that we plan to stay in contact over the summer to work on the meeting
 
-# Winter Semester
+# Capstone Part 2
 
 ## Meeting on September 11, 2024
 * First meeting since the winter, catching up on what we had before the summer then talked about our redesigned
