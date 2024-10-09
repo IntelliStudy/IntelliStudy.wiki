@@ -46,3 +46,9 @@
 * Suggested adding hyperlink for quiz correct solution when getting a question wrong
 * Got feedback on Quiz UI, suggested format improvement for multiple choice questions, add colour/liveliness to page
 * Suggested to validate that a file is a pdf (could convert files to pdfs?)
+
+##Meeting on October 9, 2024
+* Discussed plan for next few weeks (QA)
+* Demoing new feature additions since last meeting
+** Added new icon to show live status of file upload
+** Added delete file functionality
