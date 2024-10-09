@@ -49,6 +49,6 @@
 
 ## Meeting on October 9, 2024
 * Discussed plan for next few weeks (QA)
-* Demoing new feature additions since last meeting
-* Added new icon to show live status of file upload
-* Added delete file functionality
+* Demoing new feature additions since the last meeting, new icon to show the live status of file upload, delete file functionality after a file has been uploaded, score calculation after the quiz is taken, previous attempts page where user can access previous quizzes taken per course, overall good feedback
+* Suggested by client: Hyperlink to take another quiz right after the quiz is taken?
+* Suggested by client: Add delete confirmation modal for file and courses
