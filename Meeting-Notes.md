@@ -52,3 +52,12 @@
 * Demoing new feature additions since the last meeting, new icon to show the live status of file upload, delete file functionality after a file has been uploaded, score calculation after the quiz is taken, previous attempts page where user can access previous quizzes taken per course, overall good feedback
 * Suggested by client: Hyperlink to take another quiz right after the quiz is taken?
 * Suggested by client: Add delete confirmation modal for file and courses
+
+## Meeting on November 6, 2024
+* Showed the client the new landing page and UI improvements
+* Demoed error checks and validation to client
+* Discovered possible bug with limiting allowed number of files to upload
+* Client said that he likes the new UI changes and that the app looks a lot more cohesive now
+* Client gave ideas for what fields the Profile page should include such as first name, last name, email and password
+* Client will talk to the team manager about how they'd like the product handoff to go
+
