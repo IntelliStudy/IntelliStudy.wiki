@@ -61,3 +61,12 @@
 * Client gave ideas for what fields the Profile page should include such as first name, last name, email and password
 * Client will talk to the team manager about how they'd like the product handoff to go
 
+## Meeting on November 27, 2024
+* Final meeting to show off the final product
+* Showed off updated navbar with a profile icon from Google
+* Showed off fixed bugs in quiz generation and grading
+* Deomed new quiz page, client liked the new design
+* Discussed plan for hand-off meeting, planned for 2 weeks from today
+
+
+
