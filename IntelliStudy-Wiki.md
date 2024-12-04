@@ -72,3 +72,8 @@ Ethical use at School
 ## Initial plans for first release
 * Presentation of prototype with limited features at the end of 4910.
 * Presentation and demo of finalized product at the end of 4911.
+
+## Project link 
+(Please contact oabot040@uottawa.ca and oaly042@uottawa.ca for access):
+
+https://intellistudy-capstone.web.app
